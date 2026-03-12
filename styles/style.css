@@ -1,0 +1,40 @@
+/* shared styles */
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.text-gray{
+    color: #3A3A3A;
+}
+/* header related styles */
+header{
+    /* margin: 0 auto; */
+    padding: 0 100px;
+}
+/* nav bar related styles */
+.nav-container{
+    display: flex;
+    gap: 400px;
+    align-items: center;
+}
+.nav-container h5{
+    display: none;
+}
+.link-ul{
+    display: flex;
+    gap: 30px;
+}
+.link-ul li{
+    list-style: none;
+}
+.link-ul .link{
+    text-decoration: none;
+}
+/* banner section related styles */
+.banner-container{
+    display: flex;
+    align-items: center;
+    margin-top: 80px;   
+}
